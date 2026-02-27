@@ -1,0 +1,28 @@
+[project]
+name = "retailpulse"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dagster>=1.12.15",
+    "dagster-polars>=0.27.9",
+    "dagster-webserver>=1.12.15",
+    "fastapi>=0.133.1",
+    "google-genai>=1.64.0",
+    "ipykernel>=7.2.0",
+    "jupyterlab>=4.5.5",
+    "kaggle>=2.0.0",
+    "langchain>=1.2.10",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.8",
+    "mlflow>=3.10.0",
+    "numpy>=2.4.2",
+    "plotly>=6.5.2",
+    "polars>=1.38.1",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "uvicorn>=0.41.0",
+    "xgboost>=3.2.0",
+]
